@@ -1,0 +1,2 @@
+page creations: 396 wiki-months in both releases; |diff| median 0, max 10; relative median 0.0000%, max 0.348%
+CT page creations: 396 wiki-months in both releases; |diff| median 0, max 2; relative median 0.0000%, max 0.489%

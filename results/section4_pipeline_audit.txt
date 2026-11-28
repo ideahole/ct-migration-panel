@@ -1,0 +1,17 @@
+==============================================================================
+Section 4.1  Citation-pipeline accounting and the top-25 audit
+==============================================================================
+                                            ca      he      tr      id
+------------------------------------------------------------------------------
+self-references dropped (%)                0.3     0.1     0.4     1.4
+archive wrappers resolved (%)             20.8    14.3    48.0    21.2
+unresolvable wrappers dropped (%)          0.5     0.4     0.5     0.3
+classified citations (%)                  97.3    98.0    96.8    96.0
+generic-TLD share (%)                     59.7    67.4    67.1    66.7
+locality precision (labelled mass)        1.00    1.00    1.00     n/a
+locality recall (labelled mass)           0.74    1.00    0.86    0.00
+
+Why the locality rule was corrected: under the uncorrected ccTLD rule,
+which counts platform mirrors on local domains as local authority,
+mass-weighted precision would have been ca 0.33, he 0.31, tr 1.00, id n/a.
+Top-25 domains cover ca 14%, he 17%, tr 15%, id 23% of classified citation mass per edition.

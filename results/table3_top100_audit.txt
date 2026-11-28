@@ -1,0 +1,18 @@
+ca: top-100 domains cover 22% of citation mass; 100 labelled
+   all         precision 1.00  recall 0.65  (labelled-local mass 1306)
+   CT arm      precision 1.00  recall 0.67  (labelled-local mass 914)
+   native arm  precision 1.00  recall 0.58  (labelled-local mass 392)
+   2015-2019   precision 1.00  recall 0.56  (labelled-local mass 530)
+   2020-2025   precision 1.00  recall 0.70  (labelled-local mass 776)
+he: top-100 domains cover 28% of citation mass; 100 labelled
+   all         precision 1.00  recall 0.87  (labelled-local mass 3254)
+   CT arm      precision 1.00  recall 0.71  (labelled-local mass 1036)
+   native arm  precision 1.00  recall 0.94  (labelled-local mass 2218)
+   2015-2019   precision 1.00  recall 0.91  (labelled-local mass 1236)
+   2020-2025   precision 1.00  recall 0.85  (labelled-local mass 2018)
+tr: top-100 domains cover 27% of citation mass; 100 labelled
+   all         precision 1.00  recall 0.72  (labelled-local mass 796)
+   CT arm      precision 1.00  recall 0.73  (labelled-local mass 70)
+   native arm  precision 1.00  recall 0.72  (labelled-local mass 726)
+   2015-2019   precision 1.00  recall 0.73  (labelled-local mass 435)
+   2020-2025   precision 1.00  recall 0.71  (labelled-local mass 361)

@@ -1,0 +1,21 @@
+Trap 1  revisions with a community-defined tag: ca 0.30%, he 6.55%, tr 4.21%, id 5.75%  (spread 22x)
+        128 distinct community tags (ca 11, he 32, tr 26, id 64); in two or more editions: meta spam id {'ca': 0, 'he': 5, 'tr': 4, 'id': 4}; t144167 {'ca': 10, 'he': 14, 'tr': 17, 'id': 118}
+        two most used tags: ca escolar, article nou molt curt; he quick linker, צ'קטי; tr olası sayı vandalizmi, süzgeç 57; id artikel baru tanpa kategori, halaman dengan galat kutipan
+        share of tag uses from each edition's two most used tags: ca 63%, he 57%, tr 78%, id 34%
+Trap 2  reverts with a free-text summary, raw: ca 38.7%, he 22.7%, tr 59.0%, id 22.9%
+        tool-made share: ca 55.6%, he 71.6%, tr 35.2%, id 57.0%; within manual reverts: ca 87.1%, he 79.9%, tr 91.1%, id 53.3%
+        standardized to the pooled tool share 54.6%: ca 39.6%, he 36.3%, tr 41.4%, id 24.2%
+Trap 3  CT share of creations: all pages 8.6% vs content pages 13.8% (redirects 38.2% of page creations)
+        local/article, ed x topic: with redirects -0.12 [-0.35, +0.04] (wild p 0.228, 233 articles in cells) -> without -0.55 [-1.20, -0.09] (wild p 0.031, 71)
+        local/article, ed x length: with redirects -1.32 [-1.69, -0.92] (wild p 0.001, 681 articles in cells) -> without -1.28 [-1.75, -0.93] (wild p 0.001, 513)
+Trap 4  Catalan CT-minus-native local share before (2015-19) and after (2021-25) the source flip: raw -4.8 -> -7.4 pp; within year x topic -2.6 -> +0.9 pp
+Trap 5  median length at 180 days: CT 5.06 kB, native 3.71 kB
+Trap 5  non-local/article within editor +2.64; editor x length +1.38; editor x topic + length -1.17 [-4.24, +0.80]
+Trap 6  local/article, Catalan-only classifier -1.28 [-1.56, -1.02] (313 cells) vs multilingual -0.55 [-1.20, -0.09] (29 cells); editor only -1.29; Catalan-only fallback share ca 1%, he 100%, id 94%, tr 100%
+Trap 7  Turkish cohort local share, creation: all pages 26.6 -> 6.8 (-19.8 [-46.4, +5.3]); without database-like pages 9.5 -> 6.9 (-2.6 [-11.6, +6.4]); 2016 -> 2025 4.7 -> 6.8 (+2.2 [-6.0, +9.4])
+Trap 7  Turkish cohort local share, age180: all pages 22.6 -> 7.8 (-14.8 [-32.0, +1.4]); without database-like pages 12.9 -> 8.1 (-4.8 [-15.2, +5.3]); 2016 -> 2025 6.9 -> 7.8 (+0.9 [-9.2, +8.8])
+        2015 Turkish database-like pages at creation: {'cx': 2, 'nat': 5}; dominant hosts {'mama.mwave.me': 1, 'dhs.gov': 1, 'ysk.gov.tr': 3, 'timaticweb.com': 1, 'sonuc.ysk.gov.tr': 1}
+Deletion  ca 2023 creations: CT 2.0% vs native 2.6%, ratio 0.76 raw -> 1.03 standardized by experience x size
+Deletion  he 2023 creations: CT 3.2% vs native 10.9%, ratio 0.29 raw -> 0.61 standardized by experience x size
+Deletion  tr 2023 creations: CT 7.6% vs native 22.7%, ratio 0.33 raw -> 0.38 standardized by experience x size
+Deletion  id 2023 creations: CT 1.9% vs native 15.1%, ratio 0.12 raw -> 0.45 standardized by experience x size

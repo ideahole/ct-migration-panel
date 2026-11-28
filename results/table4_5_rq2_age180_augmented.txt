@@ -1,0 +1,41 @@
+====================================================================================================
+TABLE 4  Adjusted CT-minus-native differences, age180 snapshot, redirects and lists excluded, rule=augmented
+====================================================================================================
+sample: 2324 articles (1585 CT / 739 native), 475 editors
+Outcome            Cells               Base  BaseID     Diff             95% CI   wild p   cells/articles/editors
+non-local/article  editor              4.12    4.12    +2.70  [ +2.12, +3.28]    0.001   345/1894/345
+non-local/article  ed x length         4.12    4.95    +1.41  [ +0.60, +2.29]    0.001   207/513/182
+non-local/article  ed x topic          4.12    5.32    +0.26  [ -2.22, +2.35]    0.827   29/71/29
+non-local/article  ed x top.+len.      4.12    5.32    -1.08  [ -4.20, +0.86]       --   29/71/29
+non-local/kB       editor              0.71    0.71    +0.29  [ +0.22, +0.35]    0.001   345/1894/345
+non-local/kB       ed x length         0.71    0.72    +0.22  [ +0.08, +0.33]    0.001   207/513/182
+non-local/kB       ed x topic          0.71    0.91    +0.16  [ -0.08, +0.41]    0.157   29/71/29
+local/article      editor              1.86    1.86    -1.35  [ -1.62, -1.10]    0.001   345/1894/345
+local/article      ed x length         1.86    1.76    -1.30  [ -1.81, -0.94]    0.001   207/513/182
+local/article      ed x topic          1.86    0.71    -0.61  [ -1.28, -0.10]    0.031   29/71/29
+P(>=1 local)       editor              0.42    0.43    -0.27  [ -0.31, -0.23]    0.001   345/1894/345
+P(>=1 local)       ed x length         0.42    0.40    -0.25  [ -0.32, -0.19]    0.001   207/513/182
+P(>=1 local)       ed x topic          0.42    0.28    -0.19  [ -0.36, -0.03]    0.049   29/71/29
+
+TABLE 5  Per-edition difference in local citations per article (ed x length cells)
+Catalan          528 art  102 ed  ident  124  base 2.00 (ident 1.39)   -1.26 [ -1.93, -0.58]  wild p 0.001
+Hebrew           747 art  154 ed  ident  171  base 3.18 (ident 3.45)   -2.50 [ -3.58, -1.40]  wild p 0.001
+Turkish          799 art  168 ed  ident  175  base 0.97 (ident 0.76)   -0.64 [ -1.24, -0.24]  wild p 0.001
+Indonesian       250 art   51 ed  ident   54  base 0.50 (ident 0.32)   -0.04 [ -0.56, +0.26]  wild p 1.000
+Pooled          2324 art  475 ed  ident  513  base 1.86 (ident 1.76)   -1.30 [ -1.81, -0.94]  wild p 0.001
+Pooled w/o id   2074 art  424 ed  ident  465  base 2.02 (ident 1.93)   -1.56 [ -2.03, -1.08]  wild p 0.001
+TABLE 5  Per-edition difference in local citations per article (ed x topic cells)
+Catalan          528 art  102 ed  ident    4  base 2.00 (ident 0.50)   -0.00 [ -1.00, +1.00]  wild p 1.000
+Hebrew           747 art  154 ed  ident   17  base 3.18 (ident 1.00)   -0.48 [ -1.60, -0.00]  wild p 1.000
+Turkish          799 art  168 ed  ident   34  base 0.97 (ident 0.69)   -0.89 [ -2.26, -0.05]  wild p 0.116
+Indonesian       250 art   51 ed  ident   16  base 0.50 (ident 0.50)   -0.35 [ -1.05, -0.00]  wild p 1.000
+Pooled          2324 art  475 ed  ident   71  base 1.86 (ident 0.71)   -0.61 [ -1.28, -0.10]  wild p 0.031
+Pooled w/o id   2074 art  424 ed  ident   55  base 2.02 (ident 0.77)   -0.69 [ -1.61, -0.07]  wild p 0.054
+
+Trap 6, Catalan-only topic classifier: local/article -1.30 [-1.58,-1.03], 313 identifying cells / 1605 articles; fallback share ca 1%, he 100%, id 94%, tr 100%
+
+Topic classifier coverage (multilingual): fallback share / editor-topic cells / cells with both modes / articles in them
+  ca  2.5%  501  2  4 of 528
+  he  5.1%  709  8  17 of 747
+  tr  9.4%  732  12  34 of 799
+  id  16.0%  220  7  16 of 250

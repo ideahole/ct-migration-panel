@@ -1,0 +1,32 @@
+==============================================================================
+Section 6  Revert rate by editor stratum (tooling null applied to enforcement)
+==============================================================================
+Revert rate (%)                     ca      he      tr      id
+------------------------------------------------------------------------------
+anonymous                         41.0    39.8    55.6    23.9
+registered, <100 edits             1.4     3.2     5.0     4.9
+registered, 100-999                1.5     3.8     8.3     5.3
+registered, 1k-10k                 1.9     3.9     7.6     5.0
+registered, 10k+                   2.3     5.1    14.6     6.5
+bot                                0.3     4.2     2.5     0.7
+------------------------------------------------------------------------------
+bot share of revisions (%)        58.9    14.9    29.6    34.4
+anonymous share (%)                2.6    14.4    10.3    15.1
+------------------------------------------------------------------------------
+raw overall                        1.9     9.0    10.8     6.5
+standardized (pooled mix)          5.4     7.8    11.0     5.7
+------------------------------------------------------------------------------
+cross-edition spread: raw 5.8x  ->  standardized 2.0x
+
+mainspace revisions scanned: ca 1,551,627, he 1,665,736, tr 1,446,460, id 1,750,665
+
+Ordering check (which edition is lowest / highest within each stratum):
+  registered, <100 edits ca < he < id < tr
+  registered, 100-999    ca < he < id < tr
+  registered, 1k-10k     ca < he < id < tr
+  registered, 10k+       ca < he < id < tr
+  standardized           ca < id < he < tr
+  lowest edition is the same in every registered stratum: yes (ca)
+  full ordering identical across registered strata: yes
+
+pooled stratum mix: anon 0.108, reg:0-99 0.256, reg:100-999 0.173, reg:1k-10k 0.056, reg:10k+ 0.065, bot 0.342
